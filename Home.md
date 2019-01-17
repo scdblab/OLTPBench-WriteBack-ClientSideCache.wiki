@@ -13,4 +13,4 @@ New-Order Transaction:
 ![image](https://drive.google.com/uc?export=view&id=112x2cAreEMNzXLBDqTdi3AifHAuPHyMk)
 
 Payment Transaction:
-![image](https://drive.google.com/file/d/1bUJvmrDxS51UsutJoa0krZwZKwJ_4FR2)
+![image](https://drive.google.com/uc?export=view&id=1bUJvmrDxS51UsutJoa0krZwZKwJ_4FR2)
