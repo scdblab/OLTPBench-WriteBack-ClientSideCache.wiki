@@ -11,3 +11,6 @@ TPC-C consists of 5 transactions.  For each transaction, we provide a table that
 
 New-Order Transaction:
 ![](https://drive.google.com/file/d/112x2cAreEMNzXLBDqTdi3AifHAuPHyMk/view?usp=sharing)
+
+Payment Transaction:
+![](https://drive.google.com/file/d/1bUJvmrDxS51UsutJoa0krZwZKwJ_4FR2/view?usp=sharing)
